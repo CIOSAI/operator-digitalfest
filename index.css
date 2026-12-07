@@ -220,6 +220,8 @@ event-card p {
 	object-fit: contain;
 	width: calc(100vw - 6rem);
 	max-height: min(80svh, 48rem);
+	border: 2px solid var(--col-mute);
+	filter: contrast(0.8);
 }
 .transport-type {
 	display: flex;
