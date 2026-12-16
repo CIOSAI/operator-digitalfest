@@ -195,7 +195,7 @@ event-card p {
 	max-width: 1200px
 }
 
-.compo-rules {
+.event-description, .compo-rules {
 	max-width: 1200px;
 }
 
