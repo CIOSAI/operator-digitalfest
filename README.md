@@ -7,6 +7,8 @@ staff FL YANG
 
 digiBlock C & staff for venue
 
+ms.machirp also helped with the tag line
+
 # 2026
 
 [on demozoo](https://demozoo.org/parties/5442/)
